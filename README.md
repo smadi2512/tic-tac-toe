@@ -1,8 +1,9 @@
 # 🎮 Tic Tac Toe Game
 
 ![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react)
-![Vite](https://img.shields.io/badge/Vite-4.5.14-646CFF?logo=vite)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript)
+![Vite](https://img.shields.io/badge/Vite-4.5.14-646CFF?logo=vite)
+
 
 
 A classic **Tic Tac Toe game** built with React.js.
@@ -13,12 +14,12 @@ I developed this project as part of a guided exercise, and enjoyed turning Tic T
 
 ## 🚀 Features
 
-- 👫 Two-player mode – play with a friend.
-- ✏️ Edit player names before starting the game.
-- 📜 Game log – displays a history of moves.
-- 🎯 Active player highlighting.
-- 🏆 Game over screen – shows the winner or a draw message.
-- 🔄 Reset the game board and play again.
+- **Two-player mode** – play with a friend.
+- **Edit player names** before starting the game.
+- **Game log** – displays a history of moves.
+- **Active player highlighting**.
+- **Game over screen** – shows the winner or a draw message.
+- **Reset** the game board and **play again**.
 
 ---
 
@@ -35,12 +36,13 @@ I developed this project as part of a guided exercise, and enjoyed turning Tic T
 
 This project demonstrates fundamental React concepts:
 
-- ✅ State management with useState.
-- ✅ Deriving state (deriveWinner, deriveGameBoard).
-- ✅ Lifting state up and passing data via props.
-- ✅ Component composition and separation.
-- ✅ List rendering and keys in React
-- ✅ Updating state based on previous state in React
+- ✅ **State Management**: Using `useState` for game state
+- ✅ **Derived State**: Computing values from existing state (deriveWinner, deriveGameBoard, ...)
+- ✅ **Lifting State Up**: Sharing state between components via **`props`**
+- ✅ **Component Composition**: Building complex UIs from simple pieces
+- ✅ **Conditional Rendering**: Dynamic UI based on state
+- ✅ **List Rendering**: Rendering arrays of components with keys
+- ✅ **Immutability**: Proper state updates in React
 
 ---
 
@@ -112,6 +114,7 @@ Open your browser at http://localhost:5173 (Vite default).
 Created by **Walaa Smadi**✨ \
 Passionate React developer building modern, maintainable, scalable, performant, and user-friendly web apps.
 
+- Email: [walasmadi93@gmail.com](mailto:walasmadi93@gmail.com)
 - GitHub: [@smadi2512](https://github.com/smadi2512)
 - LinkedIn: [Walaa Smadi](https://www.linkedin.com/in/walaa-bilal-smadi/)
 
